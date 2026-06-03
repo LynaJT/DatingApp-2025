@@ -5,7 +5,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container. Test "Git Pull" from Branch feature/testPR
 
-builder.Services.AddControllers();
+builder.Services.AddControllers();	//Test 2
 builder.Services.AddDbContext<AppDbContext>(opt =>
 {
     opt.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection"));
