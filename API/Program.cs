@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container. Test "Git Pull"
+// Add services to the container. Test "Git Pull" from Branch feature/testPR
 
 builder.Services.AddControllers();
 builder.Services.AddDbContext<AppDbContext>(opt =>
